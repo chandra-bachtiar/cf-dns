@@ -1,0 +1,19 @@
+{
+	"name": "cf-dns",
+	"version": "0.1.0",
+	"description": "Cloudflare DNS CLI (Bun)",
+	"module": "index.ts",
+	"type": "module",
+	"bin": {
+		"cf-dns": "./index.ts"
+	},
+	"private": true,
+	"scripts": {
+		"start": "bun run index.ts",
+		"dev": "bun --watch run index.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"typescript": "^5"
+	}
+}
